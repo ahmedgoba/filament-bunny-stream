@@ -1,0 +1,48 @@
+{
+    "name": "ahmedgoba/filament-bunny-stream",
+    "description": "Bunny Stream videos for Laravel and Filament: upload straight from a Filament form to Bunny, and fill each video's length once Bunny has encoded it.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "filament/forms": "^5.12",
+        "illuminate/contracts": "^13.0",
+        "spatie/laravel-package-tools": "^1.93"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.32",
+        "orchestra/testbench": "^11.4",
+        "pestphp/pest": "^5.4",
+        "pestphp/pest-plugin-laravel": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AhmedGoba\\FilamentBunnyStream\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AhmedGoba\\FilamentBunnyStream\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AhmedGoba\\FilamentBunnyStream\\FilamentBunnyStreamServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "lint": "vendor/bin/pint --test",
+        "build": "npm ci && npm run build"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

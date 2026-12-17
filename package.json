@@ -1,0 +1,13 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "esbuild resources/js/bunny-video-upload.js --bundle --minify --format=esm --target=es2022 --outfile=resources/dist/bunny-video-upload.js"
+    },
+    "dependencies": {
+        "tus-js-client": "^4.3.1"
+    },
+    "devDependencies": {
+        "esbuild": "^0.28.2"
+    }
+}
