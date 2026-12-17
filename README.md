@@ -11,12 +11,6 @@ Bunny Stream videos for Laravel 13 and Filament 5:
 
 ## Install
 
-```json
-"repositories": [
-    { "type": "vcs", "url": "git@github.com:ahmedgoba/filament-bunny-stream.git" }
-]
-```
-
 ```sh
 composer require ahmedgoba/filament-bunny-stream
 ```
@@ -74,8 +68,9 @@ Composer symlinks it into `vendor/`:
 composer require ahmedgoba/filament-bunny-stream:@dev
 ```
 
-Switch back to the `vcs` repository and a tagged version (`composer require ahmedgoba/filament-bunny-stream:^1.0`)
-before deploying: a server without the local folder cannot install from a `path` repository.
+Before deploying, remove the `path` repository and go back to a released version
+(`composer require ahmedgoba/filament-bunny-stream:^1.0`): a server without the local folder cannot install from a
+`path` repository.
 
 ## Develop
 
